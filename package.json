@@ -1,0 +1,21 @@
+{
+  "name": "dad-joke-vestaboard",
+  "version": "1.0.0",
+  "description": "Daily dad jokes displayed on Vestaboard",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node -e \"require('./app.js').postDailyJoke()\""
+  },
+  "dependencies": {
+    "node-cron": "^3.0.3"
+  },
+  "keywords": [
+    "vestaboard",
+    "dad-jokes",
+    "automation",
+    "scheduler"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
